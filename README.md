@@ -1,4 +1,3 @@
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/iso-27001-ai-mcp.html)
 
 # Iso 27001 Ai MCP
 
@@ -229,4 +228,3 @@ pip install meok-iso-27001-ai-mcp
 ## License
 
 MIT © [MEOK AI Labs](https://meok.ai)
-
