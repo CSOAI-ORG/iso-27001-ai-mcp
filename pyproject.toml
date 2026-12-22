@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "iso-27001-ai-mcp"
-version = "1.0.14"
+version = "1.0.15"
 readme = "README.md"
 description = "AI-powered iso 27001 ai MCP server for agents. Supports audit isms, risk assessment, gap analysis. By MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -28,4 +28,5 @@ packages = ["."]
 only-include = ["auth_middleware.py", "server.py"]
 
 [project.scripts]
+iso-27001-ai-mcp = "server:main"
 iso_27001_ai_mcp = "server:main"
