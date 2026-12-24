@@ -17,7 +17,7 @@ sys.path.insert(0, os.getcwd())
 
 from starlette.requests import Request
 from starlette.responses import JSONResponse, Response
-from server import mcp as mcp_server
+from .server import mcp as mcp_server
 
 
 SERVICE_NAME = os.path.basename(os.getcwd())
