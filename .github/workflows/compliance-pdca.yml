@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'server.py'
+      - 'iso_27001_ai_mcp/server.py'
 
 permissions: {}
 
@@ -29,13 +29,13 @@ jobs:
         run: pip install "mcp<2" pydantic httpx
 
       - name: Syntax check
-        run: python -m py_compile server.py
+        run: python -m py_compile iso_27001_ai_mcp/server.py
 
       - name: Import test
         run: |
           python -c "
           import importlib.util, sys
-          spec = importlib.util.spec_from_file_location('server', 'server.py')
+          spec = importlib.util.spec_from_file_location('server', 'iso_27001_ai_mcp/server.py')
           mod = importlib.util.module_from_spec(spec)
           spec.loader.exec_module(mod)
           print('IMPORT: PASS')
@@ -45,7 +45,7 @@ jobs:
 
       - name: Security check — no hardcoded keys
         run: |
-          if grep -rn 'sk_live_\|sk_test_\|AKIA\|ghp_\|glpat-' server.py; then
+          if grep -rn 'sk_live_\|sk_test_\|AKIA\|ghp_\|glpat-' iso_27001_ai_mcp/server.py; then
             echo "::error::Hardcoded API key detected"
             exit 1
           fi

@@ -17,4 +17,4 @@ ENV PATH="/home/nicholas/.venv/bin:$PATH"
 COPY --chown=nicholas:nicholas . /app
 RUN uv pip install -e .
 
-CMD ["python", "mcp-wrapper.py"]
+CMD ["python", "iso_27001_ai_mcp/mcp-wrapper.py"]
