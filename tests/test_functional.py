@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.expanduser("~/clawd/meok-labs-engine/shared"))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) + "/..")
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + "/..")
 
-import server as srv
+from iso_27001_ai_mcp import server as srv
 
 
 @pytest.fixture(autouse=True)

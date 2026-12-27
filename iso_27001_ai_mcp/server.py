@@ -377,7 +377,7 @@ def audit_isms(
     controls_implemented: Optional[list[str]] = None,
     caller: str = "anonymous",
     tier: str = "free",
-    api_key: str = "") -> str:
+    api_key: str = "") -> dict:
     """Audit an Information Security Management System against ISO 27001:2022
     Annex A controls (93 controls across 4 themes: Organizational, People,
     Physical, Technological). Returns compliance status per theme with gap
@@ -491,7 +491,7 @@ def risk_assessment(
     existing_controls: Optional[list[str]] = None,
     caller: str = "anonymous",
     tier: str = "free",
-    api_key: str = "") -> str:
+    api_key: str = "") -> dict:
     """Perform information security risk assessment per ISO 27005 methodology.
     Identifies threats, assesses likelihood and impact, calculates risk levels,
     and recommends treatment options with specific ISO 27001 Annex A controls.
@@ -635,7 +635,7 @@ def gap_analysis(
     focus_themes: Optional[list[str]] = None,
     caller: str = "anonymous",
     tier: str = "free",
-    api_key: str = "") -> str:
+    api_key: str = "") -> dict:
     """Compare current controls to ISO 27001:2022 requirements and identify gaps.
     Provides prioritized remediation roadmap with effort estimates.
 
@@ -766,7 +766,7 @@ def crosswalk_to_ai(
     focus_area: str = "all",
     caller: str = "anonymous",
     tier: str = "free",
-    api_key: str = "") -> str:
+    api_key: str = "") -> dict:
     """Map ISO 27001 controls to AI-specific requirements via ISO 42001 bridge.
     Shows how existing ISMS controls extend to AI governance, identifying
     where additional AI-specific controls are needed.
@@ -882,7 +882,7 @@ def generate_soa(
     exclusion_justifications: Optional[dict[str, str]] = None,
     caller: str = "anonymous",
     tier: str = "free",
-    api_key: str = "") -> str:
+    api_key: str = "") -> dict:
     """Generate a Statement of Applicability (SoA) per ISO 27001:2022 clause 6.1.3(d).
     The SoA documents which Annex A controls are applicable, implemented, excluded,
     and the justification for exclusions. Required for ISO 27001 certification.
@@ -1010,7 +1010,7 @@ def incident_classification(
     ai_system_involved: bool = False,
     caller: str = "anonymous",
     tier: str = "free",
-    api_key: str = "") -> str:
+    api_key: str = "") -> dict:
     """Classify security incidents per ISO 27001 incident management framework
     (controls A.5.24-A.5.28). Determines severity, notification requirements,
     response procedures, and evidence collection needs. Includes AI-specific
