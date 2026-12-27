@@ -24,11 +24,11 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -e ".[dev]" 2>/dev/null || pip install -e . 2>/dev/null || pip install -r requirements.txt 2>/dev/null || true
+          python -m pip install .
           pip install pytest pytest-asyncio ruff
 
       - name: Lint with ruff
         run: ruff check . --select E,W,F --ignore E501 || true
 
       - name: Run tests
-        run: pytest tests/ -v --tb=short 2>/dev/null || pytest -v --tb=short 2>/dev/null || echo "No tests found"
+        run: python -m pytest tests/ -v --tb=short
